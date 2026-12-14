@@ -1,3 +1,4 @@
 pytest
 pytest-asyncio
 trame
+trame-mcp

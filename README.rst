@@ -28,6 +28,13 @@ Installation
 
     pip install trame-dataclass
 
+To let agents (MCP) reach your models, install the ``mcp`` extra, which adds
+``trame-mcp``:
+
+.. code-block:: console
+
+    pip install "trame-dataclass[mcp]"
+
 Requires Python 3.10+.
 
 Field descriptors

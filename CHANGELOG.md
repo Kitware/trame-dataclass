@@ -2,6 +2,14 @@
 
 <!-- version list -->
 
+## v2.3.0 (2026-12-17)
+
+### Features
+
+- **mcp**: Let agents (MCP) reach models
+  ([`0f33512`](https://github.com/Kitware/trame-dataclass/commit/0f335128c9532f8f3e13f550e9f8236a80980993))
+
+
 ## v2.2.2 (2026-10-16)
 
 ### Bug Fixes
